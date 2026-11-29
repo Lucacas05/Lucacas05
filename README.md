@@ -6,7 +6,7 @@
 | Host | UC3M / Computer Science |
 | Shell | zsh |
 | IDE | VS Code |
-| Uptime | 21 years, 5 months, 22 days |
+| Uptime | 21 years, 5 months, 23 days |
 
 ## Languages
 
